@@ -1,0 +1,1 @@
+morcus.net does not currently transmit any user data from the client to the server (with the exception of data such as the search query which is required to complete the request).
